@@ -1,5 +1,51 @@
 #include <stdio.h>
 
+
+int main()
+{
+
+    unsigned short data = 0x5678;
+    unsigned short msk1 = 0xF000;
+    unsigned short msk2 = 0x0F00;
+    unsigned short msk3 = 0x00F0;
+    unsigned short msk4 = 0x000F;
+
+    printf("Result_1 = %#.4X\n", data & msk1);
+    printf("Result_2 = %#.4X\n", data & msk2);
+    printf("Result_3 = %#.4X\n", data & msk3);
+    printf("Result_4 = %#.4X\n", data & msk4);
+
+
+ return 0;
+}
+
+  
+
+
+
+
+
+/*
+int main()
+{
+
+    int a=0, b=0;
+
+    printf("두개의 정수값을 입력하세요 : ");
+    scanf("%d %d", &a, &b);
+
+    printf("%d > %d : %d\n", a, b, a>b);
+    printf("%d < %d : %d\n", a, b, a<b);
+    printf("%d >= %d : %d\n", a, b, a>=b);
+    printf("%d <= %d : %d\n", a, b, a<=b);
+    printf("%d == %d : %d\n", a, b, a==b);
+    printf("%d != %d : %d\n", a, b, a!=b);
+
+    return 0;
+
+}
+
+
 main()
 {
     int a = 34;
@@ -28,7 +74,7 @@ main()
 
 
 
-/*
+
 int main()
 {
 
