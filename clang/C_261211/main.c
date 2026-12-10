@@ -1,5 +1,35 @@
 #include <stdio.h>
 
+
+int main()
+{
+
+    int a = 37, b = 13;
+    int result;
+
+    result = a + b;
+    printf("a + b = %d\n", result);
+
+    result = a - b;
+    printf("a - b = %d\n", result);
+
+    result = a * b;
+    printf("a * b = %d\n", result);
+
+    result = a / b;
+    printf("a / b = %d\n", result);
+
+    result = a % b;
+    printf("a %% b = %d\n", result);
+
+
+    return 0;
+}
+
+
+
+
+/*
 main()
 {
     int amount = 0;
@@ -22,3 +52,4 @@ main()
 
     return 0;
 }
+*/
