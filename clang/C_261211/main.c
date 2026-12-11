@@ -1,55 +1,78 @@
 #include <stdio.h>
 
 
-int main()
-{
+int main()   {
 
-    int a = 37, b = 13;
-    int result;
+    for(int i = 0; i < 5; i++){
 
-    result = a + b;
-    printf("a + b = %d\n", result);
+        for(int j = 0; j <= i; j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    for(int i = 4; i > 0; i--){
 
-    result = a - b;
-    printf("a - b = %d\n", result);
+        for(int j = 0; j < i; j++){
+            printf("*");
+        }
+        printf("\n");
+    }
 
-    result = a * b;
-    printf("a * b = %d\n", result);
-
-    result = a / b;
-    printf("a / b = %d\n", result);
-
-    result = a % b;
-    printf("a %% b = %d\n", result);
-
-
-    return 0;
 }
-
 
 
 
 /*
-main()
+int main(){
+
+int weight;
+int count = 0;
+
+for(weight = 80; weight > 60; weight--){
+   printf("빡시게 운동하세...1Kg 뺴자\n");
+    count++;
+}
+printf("축하해 운동 그만해도 될거야\n");
+printf("총 %d 일 운동했네\n", count);
+
+}
+
+
+
+
+int main()
 {
-    int amount = 0;
-    int price = 0;
-    int total_price = 0;
 
-    printf("amount = %d, price = %d, total_price = %d\n", amount, price, total_price);
+    int weight = 80;
+    int count = 0;
+    int select;
 
-    printf("수량을 입력하세요 : ");
-    scanf("%d", &amount);
+    do
+    {
+        printf("매일 빡시게 운동해서 1Kg을 뺀다\n");
+        weight--;
+        count++;    
 
-    printf("\n");
+        printf("운동을 더 할꺼야?\n");
+        printf("1 : Yes,     2: NO (숫자를 입력)\n");
+        scanf("%d", &select);
 
-    printf("가격을 입력하세요 : ");
-    scanf("%d", &price);
+        if(select == 2)
+        {
+            break;
+        }
+    }while(weight > 60);
 
-    total_price = amount * price;
+    {
+    printf("축하해 돼지 탈출\n");
+    printf("%d 일 운동했네\n", count);
 
-    printf("총 금액은 %d원 입니다.\n", total_price);
+    }
+
 
     return 0;
+
+    
 }
 */
+
