@@ -1,6 +1,65 @@
 #include <stdio.h>
 
+void locar();
 
+int main(){
+    
+    int i =5;
+    int var = 10;
+
+    printf("var : %d\n",var);
+
+    if(i<10){
+        local();
+        int var = 30;
+        printf("var : %d\n",var);
+    
+    }
+    printf("var : %d\n",var);
+    
+    return 0;
+}
+
+void local(){
+    int var =20;
+    printf("var : %d\n",var);
+
+}
+
+
+
+
+
+
+
+
+/*
+
+void print_hello(void);
+
+
+int main(){
+
+    printf("함수를 불러보자 : ");
+    print_hello();
+
+    printf("함수를 또 불러보자 : ");
+    print_hello();
+
+    return 0;
+}
+
+
+void print_hello(void){
+    printf("Hello, World!\n");
+}
+
+ 
+
+
+
+
+/*
 int main()   {
 
     for(int i = 0; i < 5; i++){
