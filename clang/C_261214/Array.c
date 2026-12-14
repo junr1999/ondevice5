@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 
-
+/*
 int main(){
 
     int decimal;
@@ -29,7 +29,7 @@ int main(){
     printf("\n\n");
 }
 
-/*
+
 int main(){
     
     int arr[5];
