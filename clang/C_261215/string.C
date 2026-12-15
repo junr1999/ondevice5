@@ -1,5 +1,33 @@
 #include <stdio.h>
 
+int str_length(char *str);
+
+int main(){
+    char str[] = "Good Morning";
+    printf("String length: %d\n", str_length(str));
+    return 0;
+
+}
+
+int str_length(char *str){
+    int i=0;
+    while(str[i]){
+        i++;
+    }
+    return i;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*
 int main(){
     char sentence_1[5] = {'G', 'o', 'o', 'd', '\0'};
     char sentence_2[5] = {'G', 'o', 'o', 'd', 0};
@@ -16,7 +44,7 @@ int main(){
 
 }
 
-/*
+
 int main() {    
     char null_1 = '\0';
     char null_2 = 0;
