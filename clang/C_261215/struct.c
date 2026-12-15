@@ -3,6 +3,28 @@
 
 
 typedef struct{
+    int a, b
+}test;
+
+int main(){
+    test st;        //일반적인 구조체 타입의 변수선언
+    test *ptr;      //구조체 타입의 포인터 변수 선언 - 절대 구조체 아님.. 구조체를 가리키는 포인터
+
+    ptr = &st;      //st라는 구조체의 주소를 가지는 포인터 ptr
+
+    (*ptr).a=1;     // st.a값도 1로 변함
+    (*ptr).b=2;     // st.b값도 2로 변함
+
+    printf("st 멤버 a : %d\n", st.a);
+    printf("st 멤버 b : %d\n", st.b);
+
+}
+
+
+
+/*
+
+typedef struct{
     char name[20];
     char phoneNumber[20];
     int ringTone;
@@ -22,8 +44,6 @@ int main(){
 }
 
 
-
-/*
 struct human {
     int age;
     int height;
