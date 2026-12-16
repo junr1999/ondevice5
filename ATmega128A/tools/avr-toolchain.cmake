@@ -1,4 +1,3 @@
-```
 # 2026/09/02 버전
 # ============================================================
 # AVR GCC Toolchain File 
@@ -131,4 +130,3 @@ set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 
 # CMake 패키지는 AVR Toolchain 경로에서만 검색한다.
 set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
-```
