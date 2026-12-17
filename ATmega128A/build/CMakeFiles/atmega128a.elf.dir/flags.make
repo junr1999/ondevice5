@@ -4,7 +4,7 @@
 # compile C with /opt/microchip/avr-gcc/bin/avr-gcc
 C_DEFINES = -DF_CPU=16000000UL
 
-C_INCLUDES = -I/home/junr/workspace_ondevice5/ATmega128A -I/home/junr/workspace_ondevice5/ATmega128A/src -I/home/junr/workspace_ondevice5/ATmega128A/src/ap -I/home/junr/workspace_ondevice5/ATmega128A/src/bsp -I/home/junr/workspace_ondevice5/ATmega128A/src/hw -I/home/junr/workspace_ondevice5/ATmega128A/src/common -I/home/junr/workspace_ondevice5/ATmega128A/src/common/hw/include
+C_INCLUDES = -I/home/user11/workspace_ondevice5/ATmega128A -I/home/user11/workspace_ondevice5/ATmega128A/src -I/home/user11/workspace_ondevice5/ATmega128A/src/ap -I/home/user11/workspace_ondevice5/ATmega128A/src/bsp -I/home/user11/workspace_ondevice5/ATmega128A/src/hw -I/home/user11/workspace_ondevice5/ATmega128A/src/common -I/home/user11/workspace_ondevice5/ATmega128A/src/common/hw/include
 
 C_FLAGS = -g -std=gnu11 -mmcu=atmega128 -ffunction-sections -fdata-sections -flto -fno-fat-lto-objects -Wall -Wextra -Os -g3
 

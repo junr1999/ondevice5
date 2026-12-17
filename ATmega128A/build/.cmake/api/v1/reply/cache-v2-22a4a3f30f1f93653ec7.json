@@ -207,7 +207,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A/build"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -695,7 +695,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/pkgRedirects"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -755,7 +755,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -984,66 +984,6 @@
 			],
 			"type" : "STATIC",
 			"value" : "atmega128a"
-		},
-		{
-			"name" : "CMAKE_PROJECT_VERSION",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "0.1.0"
-		},
-		{
-			"name" : "CMAKE_PROJECT_VERSION_MAJOR",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "0"
-		},
-		{
-			"name" : "CMAKE_PROJECT_VERSION_MINOR",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "1"
-		},
-		{
-			"name" : "CMAKE_PROJECT_VERSION_PATCH",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "0"
-		},
-		{
-			"name" : "CMAKE_PROJECT_VERSION_TWEAK",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : ""
 		},
 		{
 			"name" : "CMAKE_RANLIB",
@@ -1335,7 +1275,7 @@
 				}
 			],
 			"type" : "UNINITIALIZED",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A/tools/avr-toolchain.cmake"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A/tools/avr-toolchain.cmake"
 		},
 		{
 			"name" : "CMAKE_UNAME",
@@ -1375,7 +1315,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A/build"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A/build"
 		},
 		{
 			"name" : "atmega128a_IS_TOP_LEVEL",
@@ -1399,7 +1339,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/junr/workspace_ondevice5/ATmega128A"
+			"value" : "/home/user11/workspace_ondevice5/ATmega128A"
 		}
 	],
 	"kind" : "cache",

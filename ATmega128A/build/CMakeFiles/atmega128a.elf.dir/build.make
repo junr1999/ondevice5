@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/junr/workspace_ondevice5/ATmega128A
+CMAKE_SOURCE_DIR = /home/user11/workspace_ondevice5/ATmega128A
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/junr/workspace_ondevice5/ATmega128A/build
+CMAKE_BINARY_DIR = /home/user11/workspace_ondevice5/ATmega128A/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/atmega128a.elf.dir/depend.make
@@ -70,18 +70,18 @@ include CMakeFiles/atmega128a.elf.dir/progress.make
 include CMakeFiles/atmega128a.elf.dir/flags.make
 
 CMakeFiles/atmega128a.elf.dir/main.c.obj: CMakeFiles/atmega128a.elf.dir/flags.make
-CMakeFiles/atmega128a.elf.dir/main.c.obj: /home/junr/workspace_ondevice5/ATmega128A/main.c
+CMakeFiles/atmega128a.elf.dir/main.c.obj: /home/user11/workspace_ondevice5/ATmega128A/main.c
 CMakeFiles/atmega128a.elf.dir/main.c.obj: CMakeFiles/atmega128a.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/atmega128a.elf.dir/main.c.obj"
-	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/atmega128a.elf.dir/main.c.obj -MF CMakeFiles/atmega128a.elf.dir/main.c.obj.d -o CMakeFiles/atmega128a.elf.dir/main.c.obj -c /home/junr/workspace_ondevice5/ATmega128A/main.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/atmega128a.elf.dir/main.c.obj"
+	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/atmega128a.elf.dir/main.c.obj -MF CMakeFiles/atmega128a.elf.dir/main.c.obj.d -o CMakeFiles/atmega128a.elf.dir/main.c.obj -c /home/user11/workspace_ondevice5/ATmega128A/main.c
 
 CMakeFiles/atmega128a.elf.dir/main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/atmega128a.elf.dir/main.c.i"
-	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/junr/workspace_ondevice5/ATmega128A/main.c > CMakeFiles/atmega128a.elf.dir/main.c.i
+	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/user11/workspace_ondevice5/ATmega128A/main.c > CMakeFiles/atmega128a.elf.dir/main.c.i
 
 CMakeFiles/atmega128a.elf.dir/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/atmega128a.elf.dir/main.c.s"
-	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/junr/workspace_ondevice5/ATmega128A/main.c -o CMakeFiles/atmega128a.elf.dir/main.c.s
+	/opt/microchip/avr-gcc/bin/avr-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/user11/workspace_ondevice5/ATmega128A/main.c -o CMakeFiles/atmega128a.elf.dir/main.c.s
 
 # Object files for target atmega128a.elf
 atmega128a_elf_OBJECTS = \
@@ -93,14 +93,14 @@ atmega128a_elf_EXTERNAL_OBJECTS =
 atmega128a.elf: CMakeFiles/atmega128a.elf.dir/main.c.obj
 atmega128a.elf: CMakeFiles/atmega128a.elf.dir/build.make
 atmega128a.elf: CMakeFiles/atmega128a.elf.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable atmega128a.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C executable atmega128a.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/atmega128a.elf.dir/link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Generating ATmega128A HEX file"
-	/opt/microchip/avr-gcc/bin/avr-objcopy -O ihex -R .eeprom /home/junr/workspace_ondevice5/ATmega128A/build/atmega128a.elf /home/junr/workspace_ondevice5/ATmega128A/build/atmega128a.hex
+	/opt/microchip/avr-gcc/bin/avr-objcopy -O ihex -R .eeprom /home/user11/workspace_ondevice5/ATmega128A/build/atmega128a.elf /home/user11/workspace_ondevice5/ATmega128A/build/atmega128a.hex
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Generating ATmega128A EEPROM file"
-	/opt/microchip/avr-gcc/bin/avr-objcopy -O ihex -j .eeprom --set-section-flags=.eeprom=alloc,load --no-change-warnings --change-section-lma .eeprom=0 /home/junr/workspace_ondevice5/ATmega128A/build/atmega128a.elf /home/junr/workspace_ondevice5/ATmega128A/build/atmega128a.eep
+	/opt/microchip/avr-gcc/bin/avr-objcopy -O ihex -j .eeprom --set-section-flags=.eeprom=alloc,load --no-change-warnings --change-section-lma .eeprom=0 /home/user11/workspace_ondevice5/ATmega128A/build/atmega128a.elf /home/user11/workspace_ondevice5/ATmega128A/build/atmega128a.eep
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "ATmega128A Firmware Size:"
-	/opt/microchip/avr-gcc/bin/avr-size -B /home/junr/workspace_ondevice5/ATmega128A/build/atmega128a.elf
+	/opt/microchip/avr-gcc/bin/avr-size -B /home/user11/workspace_ondevice5/ATmega128A/build/atmega128a.elf
 
 # Rule to build all files generated by this target.
 CMakeFiles/atmega128a.elf.dir/build: atmega128a.elf
@@ -111,6 +111,6 @@ CMakeFiles/atmega128a.elf.dir/clean:
 .PHONY : CMakeFiles/atmega128a.elf.dir/clean
 
 CMakeFiles/atmega128a.elf.dir/depend:
-	cd /home/junr/workspace_ondevice5/ATmega128A/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/junr/workspace_ondevice5/ATmega128A /home/junr/workspace_ondevice5/ATmega128A /home/junr/workspace_ondevice5/ATmega128A/build /home/junr/workspace_ondevice5/ATmega128A/build /home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/atmega128a.elf.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/user11/workspace_ondevice5/ATmega128A/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/user11/workspace_ondevice5/ATmega128A /home/user11/workspace_ondevice5/ATmega128A /home/user11/workspace_ondevice5/ATmega128A/build /home/user11/workspace_ondevice5/ATmega128A/build /home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/atmega128a.elf.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/atmega128a.elf.dir/depend
 

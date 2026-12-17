@@ -1,4 +1,4 @@
-# Install script for directory: /home/junr/workspace_ondevice5/ATmega128A
+# Install script for directory: /home/user11/workspace_ondevice5/ATmega128A
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,5 +45,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/junr/workspace_ondevice5/ATmega128A/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/user11/workspace_ondevice5/ATmega128A/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

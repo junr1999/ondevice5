@@ -5,17 +5,30 @@ events:
     kind: "message-v1"
     backtrace:
       - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
-      - "CMakeLists.txt:2 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       The target system is: Generic -  - AVR
       The host system is: Linux - 7.0.0-44-generic - x86_64
   -
     kind: "message-v1"
     backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      avr-gcc (AVR_8_bit_GNU_Toolchain_4.0.0_52) 15.1.0
+      Copyright (C) 2025 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "message-v1"
+    backtrace:
       - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:2 (project)"
+      - "CMakeLists.txt:7 (project)"
     message: |
       Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
       Compiler: /opt/microchip/avr-gcc/bin/avr-gcc 
@@ -29,168 +42,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/3.28.3/CompilerIdC/a.out
-      
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
-      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:2 (project)"
-    checks:
-      - "Detecting C compiler ABI info"
-    directories:
-      source: "/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme"
-      binary: "/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme"
-    cmakeVariables:
-      CMAKE_C_FLAGS: ""
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_C_ABI_COMPILED"
-      cached: true
-      stdout: |
-        Change Dir: '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme'
-        
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f0d4a/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_f0d4a.dir/build.make CMakeFiles/cmTC_f0d4a.dir/build
-        make[1]: Entering directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme'
-        Building C object CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj
-        /opt/microchip/avr-gcc/bin/avr-gcc   -std=gnu11   -v -o CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
-        Using built-in specs.
-        Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2
-        COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-gcc
-        Target: avr
-        Configured with: /home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/src/gcc/configure LDFLAGS=-L/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs/lib CPPFLAGS= --target=avr --host=x86_64-pc-linux-gnu --build=x86_64-pc-linux-gnu --prefix=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64 --libdir=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64/lib --enable-languages=c,c++ --with-dwarf2 --enable-doc --disable-shared --disable-libada --disable-libssp --disable-nls --with-avrlibc=yes --with-mpfr=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-gmp=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-mpc=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-pkgversion=AVR_8_bit_GNU_Toolchain_4.0.0_52 --with-bugurl=http://www.microchip.com
-        Thread model: single
-        Supported LTO compression algorithms: zlib
-        gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) 
-        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/'
-         /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1 -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_f0d4a.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mdouble=32 -mlong-double=64 -std=gnu11 -version -o /tmp/ccQsqow9.s
-        GNU C11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)
-        	compiled by GNU C version 7.5.0, GMP version 5.0.5, MPFR version 3.1.1, MPC version 1.0, isl version none
-        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/sys-include"
-        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include"
-        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include-fixed"
-        ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/sys-include"
-        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/include"
-        #include "..." search starts here:
-        #include <...> search starts here:
-         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include
-         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed
-         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include
-        End of search list.
-        Compiler executable checksum: e8a82c96901bfffef995f8b4ec08e2b3
-        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/'
-         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj /tmp/ccQsqow9.s
-        COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/
-        LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/
-        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.'
-        Linking C static library libcmTC_f0d4a.a
-        /usr/bin/cmake -P CMakeFiles/cmTC_f0d4a.dir/cmake_clean_target.cmake
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f0d4a.dir/link.txt --verbose=1
-        /opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_f0d4a.a CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj
-        /opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_f0d4a.a
-        make[1]: Leaving directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme'
-        
-      exitCode: 0
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
-      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:2 (project)"
-    message: |
-      Parsed C implicit include dir info: rv=done
-        found start of include info
-        found start of implicit include info
-          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include]
-          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed]
-          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include]
-        end of search list found
-        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include] ==> [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include]
-        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed] ==> [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include-fixed]
-        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include] ==> [/opt/microchip/avr-gcc/avr/include]
-        implicit include dirs: [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include;/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include-fixed;/opt/microchip/avr-gcc/avr/include]
-      
-      
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
-      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:2 (project)"
-    message: |
-      Parsed C implicit link information:
-        link line regex: [^( *|.*[/\\])(avr-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme']
-        ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f0d4a/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_f0d4a.dir/build.make CMakeFiles/cmTC_f0d4a.dir/build]
-        ignore line: [make[1]: Entering directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme']
-        ignore line: [Building C object CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-gcc   -std=gnu11   -v -o CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
-        ignore line: [Using built-in specs.]
-        ignore line: [Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2]
-        ignore line: [COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-gcc]
-        ignore line: [Target: avr]
-        ignore line: [Configured with: /home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/src/gcc/configure LDFLAGS=-L/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs/lib CPPFLAGS= --target=avr --host=x86_64-pc-linux-gnu --build=x86_64-pc-linux-gnu --prefix=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64 --libdir=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64/lib --enable-languages=c c++ --with-dwarf2 --enable-doc --disable-shared --disable-libada --disable-libssp --disable-nls --with-avrlibc=yes --with-mpfr=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-gmp=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-mpc=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-pkgversion=AVR_8_bit_GNU_Toolchain_4.0.0_52 --with-bugurl=http://www.microchip.com]
-        ignore line: [Thread model: single]
-        ignore line: [Supported LTO compression algorithms: zlib]
-        ignore line: [gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/']
-        ignore line: [ /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1 -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_f0d4a.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mdouble=32 -mlong-double=64 -std=gnu11 -version -o /tmp/ccQsqow9.s]
-        ignore line: [GNU C11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)]
-        ignore line: [	compiled by GNU C version 7.5.0  GMP version 5.0.5  MPFR version 3.1.1  MPC version 1.0  isl version none]
-        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/sys-include"]
-        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include"]
-        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include-fixed"]
-        ignore line: [ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/sys-include"]
-        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/include"]
-        ignore line: [#include "..." search starts here:]
-        ignore line: [#include <...> search starts here:]
-        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include]
-        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed]
-        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include]
-        ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: e8a82c96901bfffef995f8b4ec08e2b3]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/']
-        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj /tmp/ccQsqow9.s]
-        ignore line: [COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/]
-        ignore line: [LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C static library libcmTC_f0d4a.a]
-        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_f0d4a.dir/cmake_clean_target.cmake]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f0d4a.dir/link.txt --verbose=1]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_f0d4a.a CMakeFiles/cmTC_f0d4a.dir/CMakeCCompilerABI.c.obj]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_f0d4a.a]
-        ignore line: [make[1]: Leaving directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-u2gSme']
-        ignore line: []
-        ignore line: []
-        implicit libs: []
-        implicit objs: []
-        implicit dirs: []
-        implicit fwks: []
-      
-      
-...
-
----
-events:
-  -
-    kind: "message-v1"
-    backtrace:
-      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
-      - "/usr/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
-      - "CMakeLists.txt:7 (project)"
-    message: |
-      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
-      avr-gcc (AVR_8_bit_GNU_Toolchain_4.0.0_52) 15.1.0
-      Copyright (C) 2025 Free Software Foundation, Inc.
-      This is free software; see the source for copying conditions.  There is NO
-      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+        /home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/3.28.3/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -212,7 +64,151 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+        /home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM"
+      binary: "/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3b465/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_3b465.dir/build.make CMakeFiles/cmTC_3b465.dir/build
+        make[1]: Entering directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM'
+        Building C object CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj
+        /opt/microchip/avr-gcc/bin/avr-gcc   -std=gnu11   -v -o CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2
+        COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-gcc
+        Target: avr
+        Configured with: /home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/src/gcc/configure LDFLAGS=-L/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs/lib CPPFLAGS= --target=avr --host=x86_64-pc-linux-gnu --build=x86_64-pc-linux-gnu --prefix=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64 --libdir=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64/lib --enable-languages=c,c++ --with-dwarf2 --enable-doc --disable-shared --disable-libada --disable-libssp --disable-nls --with-avrlibc=yes --with-mpfr=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-gmp=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-mpc=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-pkgversion=AVR_8_bit_GNU_Toolchain_4.0.0_52 --with-bugurl=http://www.microchip.com
+        Thread model: single
+        Supported LTO compression algorithms: zlib
+        gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) 
+        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/'
+         /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1 -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_3b465.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mdouble=32 -mlong-double=64 -std=gnu11 -version -o /tmp/cc0Atw4g.s
+        GNU C11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)
+        	compiled by GNU C version 7.5.0, GMP version 5.0.5, MPFR version 3.1.1, MPC version 1.0, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/sys-include"
+        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include"
+        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include-fixed"
+        ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/sys-include"
+        ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include
+         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed
+         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include
+        End of search list.
+        Compiler executable checksum: e8a82c96901bfffef995f8b4ec08e2b3
+        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/'
+         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj /tmp/cc0Atw4g.s
+        COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/
+        LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/
+        COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_3b465.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_3b465.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3b465.dir/link.txt --verbose=1
+        /opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_3b465.a CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj
+        /opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_3b465.a
+        make[1]: Leaving directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include]
+          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed]
+          add: [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include]
+        end of search list found
+        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include] ==> [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include]
+        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed] ==> [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include-fixed]
+        collapse include dir [/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include] ==> [/opt/microchip/avr-gcc/avr/include]
+        implicit include dirs: [/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include;/opt/microchip/avr-gcc/lib/gcc/avr/15.1.0/include-fixed;/opt/microchip/avr-gcc/avr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(avr-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3b465/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_3b465.dir/build.make CMakeFiles/cmTC_3b465.dir/build]
+        ignore line: [make[1]: Entering directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM']
+        ignore line: [Building C object CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-gcc   -std=gnu11   -v -o CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2]
+        ignore line: [COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-gcc]
+        ignore line: [Target: avr]
+        ignore line: [Configured with: /home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/src/gcc/configure LDFLAGS=-L/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs/lib CPPFLAGS= --target=avr --host=x86_64-pc-linux-gnu --build=x86_64-pc-linux-gnu --prefix=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64 --libdir=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64/lib --enable-languages=c c++ --with-dwarf2 --enable-doc --disable-shared --disable-libada --disable-libssp --disable-nls --with-avrlibc=yes --with-mpfr=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-gmp=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-mpc=/home/jenkins/agent/workspace/XC8_AVR_xc8-avr-tc_upstream-avr/avr8-gnu-toolchain-linux_x86_64-hostlibs --with-pkgversion=AVR_8_bit_GNU_Toolchain_4.0.0_52 --with-bugurl=http://www.microchip.com]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/']
+        ignore line: [ /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1 -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_3b465.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mdouble=32 -mlong-double=64 -std=gnu11 -version -o /tmp/cc0Atw4g.s]
+        ignore line: [GNU C11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)]
+        ignore line: [	compiled by GNU C version 7.5.0  GMP version 5.0.5  MPFR version 3.1.1  MPC version 1.0  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/sys-include"]
+        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include"]
+        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/sys-include"]
+        ignore line: [ignoring duplicate directory "/opt/microchip/avr-gcc/bin/../lib/gcc/../../lib/gcc/avr/15.1.0/../../../../avr/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include]
+        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/include-fixed]
+        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: e8a82c96901bfffef995f8b4ec08e2b3]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/']
+        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj /tmp/cc0Atw4g.s]
+        ignore line: [COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/]
+        ignore line: [LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu11' '-v' '-o' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_3b465.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_3b465.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3b465.dir/link.txt --verbose=1]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_3b465.a CMakeFiles/cmTC_3b465.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_3b465.a]
+        ignore line: [make[1]: Leaving directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-LdJPSM']
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
       
   -
     kind: "try_compile-v1"
@@ -223,8 +219,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D"
-      binary: "/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D"
+      source: "/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw"
+      binary: "/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -233,13 +229,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D'
+        Change Dir: '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_20552/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_20552.dir/build.make CMakeFiles/cmTC_20552.dir/build
-        make[1]: Entering directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D'
-        Building CXX object CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj
-        /opt/microchip/avr-gcc/bin/avr-g++   -std=gnu++11   -v -o CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1dee5/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_1dee5.dir/build.make CMakeFiles/cmTC_1dee5.dir/build
+        make[1]: Entering directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw'
+        Building CXX object CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj
+        /opt/microchip/avr-gcc/bin/avr-g++   -std=gnu++11   -v -o CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2
         COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-g++
@@ -248,8 +244,8 @@ events:
         Thread model: single
         Supported LTO compression algorithms: zlib
         gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) 
-        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/'
-         /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1plus -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_20552.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mdouble=32 -mlong-double=64 -std=gnu++11 -version -mn-flash=6 -mskip-bug -fno-rtti -fno-enforce-eh-specs -fno-exceptions -o /tmp/cclQeEPY.s
+        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/'
+         /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1plus -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_1dee5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mdouble=32 -mlong-double=64 -std=gnu++11 -version -mn-flash=6 -mskip-bug -fno-rtti -fno-enforce-eh-specs -fno-exceptions -o /tmp/cc6tk0ym.s
         GNU C++11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)
         	compiled by GNU C version 7.5.0, GMP version 5.0.5, MPFR version 3.1.1, MPC version 1.0, isl version none
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
@@ -271,17 +267,17 @@ events:
          /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include
         End of search list.
         Compiler executable checksum: 945ffb808e8f853ac934f9ffed8c1416
-        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/'
-         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj /tmp/cclQeEPY.s
+        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/'
+         /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj /tmp/cc6tk0ym.s
         COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/
         LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/
-        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX static library libcmTC_20552.a
-        /usr/bin/cmake -P CMakeFiles/cmTC_20552.dir/cmake_clean_target.cmake
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_20552.dir/link.txt --verbose=1
-        /opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_20552.a CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj
-        /opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_20552.a
-        make[1]: Leaving directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D'
+        COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX static library libcmTC_1dee5.a
+        /usr/bin/cmake -P CMakeFiles/cmTC_1dee5.dir/cmake_clean_target.cmake
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1dee5.dir/link.txt --verbose=1
+        /opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_1dee5.a CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj
+        /opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_1dee5.a
+        make[1]: Leaving directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw'
         
       exitCode: 0
   -
@@ -313,13 +309,13 @@ events:
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(avr-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D']
+        ignore line: [Change Dir: '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_20552/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_20552.dir/build.make CMakeFiles/cmTC_20552.dir/build]
-        ignore line: [make[1]: Entering directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D']
-        ignore line: [Building CXX object CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-g++   -std=gnu++11   -v -o CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1dee5/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_1dee5.dir/build.make CMakeFiles/cmTC_1dee5.dir/build]
+        ignore line: [make[1]: Entering directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw']
+        ignore line: [Building CXX object CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-g++   -std=gnu++11   -v -o CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [Reading specs from /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/device-specs/specs-avr2]
         ignore line: [COLLECT_GCC=/opt/microchip/avr-gcc/bin/avr-g++]
@@ -328,8 +324,8 @@ events:
         ignore line: [Thread model: single]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 15.1.0 (AVR_8_bit_GNU_Toolchain_4.0.0_52) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/']
-        ignore line: [ /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1plus -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_20552.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mdouble=32 -mlong-double=64 -std=gnu++11 -version -mn-flash=6 -mskip-bug -fno-rtti -fno-enforce-eh-specs -fno-exceptions -o /tmp/cclQeEPY.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/']
+        ignore line: [ /opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/cc1plus -quiet -v -iprefix /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/ /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -mn-flash=6 -mskip-bug -quiet -dumpdir CMakeFiles/cmTC_1dee5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mdouble=32 -mlong-double=64 -std=gnu++11 -version -mn-flash=6 -mskip-bug -fno-rtti -fno-enforce-eh-specs -fno-exceptions -o /tmp/cc6tk0ym.s]
         ignore line: [GNU C++11 (AVR_8_bit_GNU_Toolchain_4.0.0_52) version 15.1.0 (avr)]
         ignore line: [	compiled by GNU C version 7.5.0  GMP version 5.0.5  MPFR version 3.1.1  MPC version 1.0  isl version none]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
@@ -351,17 +347,17 @@ events:
         ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 945ffb808e8f853ac934f9ffed8c1416]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/']
-        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj /tmp/cclQeEPY.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/']
+        ignore line: [ /opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/as -mmcu=avr2 -mgcc-isr -o CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj /tmp/cc6tk0ym.s]
         ignore line: [COMPILER_PATH=/opt/microchip/avr-gcc/bin/../libexec/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../libexec/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/bin/]
         ignore line: [LIBRARY_PATH=/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/:/opt/microchip/avr-gcc/bin/../lib/gcc/:/opt/microchip/avr-gcc/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX static library libcmTC_20552.a]
-        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_20552.dir/cmake_clean_target.cmake]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_20552.dir/link.txt --verbose=1]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_20552.a CMakeFiles/cmTC_20552.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [/opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_20552.a]
-        ignore line: [make[1]: Leaving directory '/home/junr/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-serB0D']
+        ignore line: [COLLECT_GCC_OPTIONS='-std=gnu++11' '-v' '-o' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mdouble=32' '-mlong-double=64' '-specs=device-specs/specs-avr2' '-dumpdir' 'CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX static library libcmTC_1dee5.a]
+        ignore line: [/usr/bin/cmake -P CMakeFiles/cmTC_1dee5.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1dee5.dir/link.txt --verbose=1]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-ar qc libcmTC_1dee5.a CMakeFiles/cmTC_1dee5.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/opt/microchip/avr-gcc/bin/avr-ranlib libcmTC_1dee5.a]
+        ignore line: [make[1]: Leaving directory '/home/user11/workspace_ondevice5/ATmega128A/build/CMakeFiles/CMakeScratch/TryCompile-ZdR0Vw']
         ignore line: []
         ignore line: []
         implicit libs: []
