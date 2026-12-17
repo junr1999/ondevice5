@@ -2,31 +2,78 @@
 #include <avr/io.h>
 #include <util/delay.h>
 
+#define LED_DDR     DDRD
+#define LED_PORT    PORTD
+
+void GPIO_Init();
+void GPIO_Output(uint8_t data);
+void GPIO_ledShift(uint8_t i, uint8_t *data);
+
 int main(){
-    DDRD = 0xff;
+
+    GPIO_Init();
+
+    uint8_t ledData = 0x81;
 
     while(1){
-        //PORTD = 0x80;
-        int _Shift = 0x80;
-        for (int i = 0; i<8 ; i++){
-            
-            _Shift <<= 1;
-            _Shift ++;
-            PORTD = _Shift;
-            _delay_ms(100);
-        }
-        for (int i = 0; i<8 ; i++){
-            
-            _Shift <<= 1;
-            _Shift & 0xfe;
-            PORTD = _Shift;
-            _delay_ms(100);
-        }
 
+        for(uint8_t i = 0; i <8; i ++){
+            GPIO_ledShift(i, &ledData);
+            GPIO_Output(ledData);
+            _delay_ms(500);
+        }
     }
 
 
 }
+
+
+void GPIO_Init(){
+
+    LED_DDR = 0xff;
+
+}
+
+void GPIO_Output(uint8_t data){
+    LED_PORT = data;
+
+}
+
+void GPIO_ledShift(uint8_t i, uint8_t *data){
+    *data = (1<<i) | (1<<(7 - i));
+
+
+}
+
+
+
+
+
+// int main(){
+//     DDRD = 0xff;
+
+//     while(1){
+//         //PORTD = 0x80;
+//         int _Shift = 0x80;
+//         for (int i = 0; i<8 ; i++){
+            
+//             _Shift <<= 1;
+//             _Shift ++;
+//             PORTD = _Shift;
+//             _delay_ms(100);
+//         }
+//         for (int i = 0; i<8 ; i++){
+            
+//             _Shift <<= 1;
+//             _Shift & 0xfe;
+//             PORTD = _Shift;
+//             _delay_ms(100);
+//         }
+
+//     }
+
+
+// }
 
 
 // uint8_t ledArr[] =
