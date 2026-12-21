@@ -2,37 +2,36 @@
 #include "./driver/led.h"
 
 
-
 int main(){
 
         LED_tbl led;
         led.port = &PORTD;
-        led.pinNumber =0;
-
+        led.pinNumber = 0x00;
+        
         led_Init(&led);
 
     while (1){
         ledOn(&led);
-        _delay_ms(200);
-        ledOff(&led);
-        _delay_ms(200);
 
+         _delay_ms(200);
+        for(int i = 0; i < 7; i++ ){
+            
+            ledLeftShift(&led); 
+            _delay_ms(200);
+         //   printf("%d",led.pinNumber);
+        }
+
+        for(int i = 0; i < 7; i++ ){
+            
+            ledRightShift(&led); 
+            _delay_ms(200);
+         //   printf("%d",led.pinNumber);
+        }
+        //ledOff(&led);
+        //_delay_ms(200);
     }
 
-
-
-
 }
-
-
-
-
-
-
-
-
-
-
 
 
 // int main(){

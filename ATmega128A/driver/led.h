@@ -16,8 +16,8 @@ typedef struct {
 void led_Init(LED_tbl *led);
 void ledOn(LED_tbl *led);
 void ledOff(LED_tbl *led);
-
-
+void ledLeftShift(LED_tbl *led);
+void ledRightShift(LED_tbl *led);
 
 
 // #define LED_DDR     DDRD        //0010 0010  
