@@ -1,0 +1,34 @@
+#include <avr/io.h>
+#include <util/delay.h>
+
+#define LED_DDR     DDRD
+#define LED_PORT    PORTD
+
+typedef struct {
+
+    //volatile은 컴파일러에게 최적화 하지 말고 제대로 하라는 신호
+    volatile uint8_t *port;     // port 라는 이름의 구조체 멤버를 포인터 변수로 선언
+    uint8_t          pinNumber; // 포트 넘버를 제어하기 위해 pinNumber 선언
+    
+}LED_tbl;
+
+
+void led_Init(LED_tbl *led);
+void ledOn(LED_tbl *led);
+void ledOff(LED_tbl *led);
+
+
+
+
+// #define LED_DDR     DDRD        //0010 0010  
+// #define LED_PORT    PORTD       //1111 1101 //출력
+//                    //PIND         0000 0000 //입력
+
+// void GPIO_Init();
+// void GPIO_Output(uint8_t data);
+// void GPIO_ledShift(uint8_t i, uint8_t *data);
+
+
+
+
+

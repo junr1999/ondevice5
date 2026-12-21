@@ -36,6 +36,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # 프로젝트 루트의 C/C++ 소스
 file(GLOB ROOT_SOURCE_FILES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/*.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/driver/*.c"
     "${CMAKE_CURRENT_SOURCE_DIR}/*.cpp"
 )
 
@@ -71,10 +72,13 @@ target_compile_definitions(${EXECUTABLE} PRIVATE
 
 target_include_directories(${EXECUTABLE} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}"
+    "${CMAKE_CURRENT_SOURCE_DIR}/driver"
+
+
     "${CMAKE_CURRENT_SOURCE_DIR}/src"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/ap"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/bsp"
-    "${CMAKE_CURRENT_SOURCE_DIR}/src/hw"
+    "${CMAKE_CURRENT_SOURCE_DISR}/src/hw"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/common"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/common/hw/include"
 )
