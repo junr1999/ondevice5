@@ -1,7 +1,6 @@
 
 #include "./driver/led.h"
 
-
 int main(){
 
         LED_tbl led;
@@ -18,17 +17,14 @@ int main(){
             
             ledLeftShift(&led); 
             _delay_ms(200);
-         //   printf("%d",led.pinNumber);
         }
 
         for(int i = 0; i < 7; i++ ){
             
             ledRightShift(&led); 
             _delay_ms(200);
-         //   printf("%d",led.pinNumber);
         }
-        //ledOff(&led);
-        //_delay_ms(200);
+        
     }
 
 }

@@ -1,17 +1,13 @@
 #include "led.h"
 
-
-// PORTX DDRX PINx 는 1바이트 차이  ex) PORTD -1 == DDRD
-void led_Init(LED_tbl *led){                        // 주소값을 입력으로 받아야함
+void led_Init(LED_tbl *led){                     
    
     *(led->port - 1) = 0xff;
     
 
-
 }
 void ledOn(LED_tbl *led){
     *(led->port) |= (1 <<led->pinNumber);
-
 
 }
 
@@ -27,6 +23,8 @@ void ledLeftShift(LED_tbl *led){
 void ledRightShift(LED_tbl *led){
         *(led->port) = (*(led->port) >> 1 );
 }
+
+
 
 
 // void GPIO_Init(){
