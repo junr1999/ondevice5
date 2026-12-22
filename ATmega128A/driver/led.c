@@ -18,10 +18,11 @@ void ledOff(LED_tbl *led){
 }
 
 void ledLeftShift(LED_tbl *led){
-        *(led->port) = (*(led->port) << 1 );
+        *(led->port) = (*(led->port) << 1 ) | (*(led->port) >> 7 )  ;
+
 }
 void ledRightShift(LED_tbl *led){
-        *(led->port) = (*(led->port) >> 1 );
+        *(led->port) = (*(led->port) >> 1 ) | (*(led->port) << 7 );
 }
 
 
