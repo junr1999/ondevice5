@@ -4,6 +4,22 @@
 #define LED_DDR     DDRD
 #define LED_PORT    PORTD
 
+#define BUTTON_DDR  DDRG
+#define BUTTON_PIN  PING
+#define BUTTON_ON   0
+#define BUTTON_OFF  1
+#define BUTTON_TOG  2
+
+enum{PUSHED, RELEASED};
+enum{NO_ACT, ACT_PUSH, ACT_RELEASE};
+
+typedef struct {
+    volatile uint8_t *ddr;
+    volatile uint8_t *pin;
+    uint8_t          btnPin;
+    uint8_t          prevState;
+}BUTTON_cfg;
+
 typedef struct {
 
     //volatile은 컴파일러에게 최적화 하지 말고 제대로 하라는 신호
@@ -12,6 +28,8 @@ typedef struct {
     
 }LED_tbl;
 
+void buttonInit(BUTTON_cfg *button, volatile uint8_t *ddr, volatile uint8_t *pin, uint8_t pinNum);
+uint8_t buttonGetState(BUTTON_cfg *button);
 
 void led_Init(LED_tbl *led);
 void ledOn(LED_tbl *led);

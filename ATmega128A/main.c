@@ -1,5 +1,5 @@
 
-//#include "./driver/led.h" //led.h 호출
+#include "./driver/led.h" //led.h 호출
 
 
 // LED 2진 count 점등
@@ -9,36 +9,97 @@
 #include <stdint.h>       // uint8_t, uint16_t 자료형 정의
 #include <util/delay.h>   // _delay_ms() 함수 사용
 
+// 5161AS (공음극, Common Cathode)
+// bit 순서: DP(7) B(6) A(5) C(4) F(3) G(2) D(1) E(0)
+
+#define SEG_0   0x7B    // 0b01111011 (A, B, C, D, E, F)
+#define SEG_1   0x50    // 0b01010000 (B, C)
+#define SEG_2   0x67    // 0b01100111 (A, B, D, E, G)
+#define SEG_3   0x76    // 0b01110110 (A, B, C, D, G)
+#define SEG_4   0x5C    // 0b01011100 (B, C, F, G)
+#define SEG_5   0x3E    // 0b00111110 (A, C, D, F, G)
+#define SEG_6   0x3F    // 0b00111111 (A, C, D, E, F, G)
+#define SEG_7   0x70    // 0b01110000 (A, B, C)
+#define SEG_8   0x7F    // 0b01111111 (A, B, C, D, E, F, G)
+#define SEG_9   0x7E    // 0b01111110 (A, B, C, D, F, G)
+
+
 int main(){
+    LED_DDR = 0xff;         // LED 포트 출력 설정
+    
+    BUTTON_cfg btnOn;
+    BUTTON_cfg btnOff;
+    BUTTON_cfg btnTog;
 
-    DDRG = 0x00;    //G 포트를 입력으로 설정
-    DDRD = 0xff;    // LED 포트가 연결된 것 출력
+    LED_tbl seg;
+    seg.port = &PORTA;
+    seg.pinNumber = 0x00;
+    led_Init(&seg);
+    uint8_t segNum[10] = {SEG_0, SEG_1, SEG_2, SEG_3, SEG_4, SEG_5, SEG_6, SEG_7, SEG_8, SEG_9};
 
-    uint8_t ledData = 0x12;
-    uint8_t buttonData;         //버튼 입력을 받을 변수 선언
-    int flag = 0;               //ATmega128A 계열에서 int형은 2Byte임 
+    buttonInit(&btnOn, &BUTTON_DDR, &BUTTON_PIN, BUTTON_ON);
+    buttonInit(&btnOff, &BUTTON_DDR, &BUTTON_PIN, BUTTON_OFF);
+    buttonInit(&btnTog, &BUTTON_DDR, &BUTTON_PIN, BUTTON_TOG);
+    int i=0;
+    while (1){
 
-    PORTD = 0x00;
+        if(buttonGetState(&btnOn) == ACT_RELEASE){
+            if(i<9)
+            i++;
 
-    while(1){
-
-        buttonData = PING;
-
-        if((buttonData & (1<<1)) == 0){
-            _delay_ms(300);   
-            ledData = (ledData >> 7) | (ledData << 1); 
-            PORTD = ledData; 
+            PORTA = segNum[i];
+            
         }
+        if(buttonGetState(&btnOff) == ACT_RELEASE){
+            if(i>0)
+            i--;
 
-        if((buttonData & (1<<0)) == 0){
-            ledData= (ledData >> 1) | (ledData << 7);
-            _delay_ms(300);
-            PORTD = ledData;
+            PORTA = segNum[i];
+
         }
-        
+        if(buttonGetState(&btnTog) == ACT_RELEASE){
+            LED_PORT = 0xFF;
+        }   
     }
-
+    
+    
 }
+
+
+
+
+
+
+// int main(){
+
+//     DDRG = 0x00;    //G 포트를 입력으로 설정
+//     DDRD = 0xff;    // LED 포트가 연결된 것 출력
+
+//     uint8_t ledData = 0x12;
+//     uint8_t buttonData;         //버튼 입력을 받을 변수 선언
+//     int flag = 0;               //ATmega128A 계열에서 int형은 2Byte임 
+
+//     PORTD = 0x00;
+
+//     while(1){
+
+//         buttonData = PING;
+
+//         if((buttonData & (1<<1)) == 0){
+//             _delay_ms(300);   
+//             ledData = (ledData >> 7) | (ledData << 1); 
+//             PORTD = ledData; 
+//         }
+
+//         if((buttonData & (1<<0)) == 0){
+//             ledData= (ledData >> 1) | (ledData << 7);
+//             _delay_ms(300);
+//             PORTD = ledData;
+//         }
+        
+//     }
+
+// }
 
 // #include <avr/io.h>
 // #include <util/delay.h>
