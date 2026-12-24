@@ -38,9 +38,6 @@ int main(){
     led_Init(&seg);
     led_Init(&seg_con);
 
-
-
-
     uint8_t segNum[10] = {SEG_0, SEG_1, SEG_2, SEG_3, SEG_4, SEG_5, SEG_6, SEG_7, SEG_8, SEG_9};
 
     buttonInit(&btnOn, &BUTTON_DDR, &BUTTON_PIN, BUTTON_ON);
